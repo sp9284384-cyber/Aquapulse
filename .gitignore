@@ -1,0 +1,13 @@
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/aquapulse.db
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+**/.env
+!.env.example
+firmware/readings.csv
+firmware/__pycache__/
+firmware/**/__pycache__/
