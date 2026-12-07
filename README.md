@@ -293,4 +293,4 @@ python firmware/tools/analyse_tables.py measurements.csv
 The tool reports each sample's absolute percentage error and the mean
 absolute percentage error. These are only as reliable as the paired
 measurements supplied; no accuracy is claimed until tests use real reference
-readings and documented conditions.
+readings and certain documented conditions.
